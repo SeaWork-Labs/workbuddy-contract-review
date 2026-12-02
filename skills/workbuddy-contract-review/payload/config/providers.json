@@ -1,0 +1,79 @@
+{
+  "_说明": "预置大模型厂商清单（均为 OpenAI 兼容协议 /v1/chat/completions）。把选中厂商的 base_url 与 model 填到 ~/.workbuddy/config/contract-review/llm.json 即可。",
+  "_注意": "以下均不含任何密钥，密钥由用户自行申请并只保存在本机用户目录。",
+
+  "providers": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek 深度求索",
+      "base_url": "https://api.deepseek.com/v1",
+      "default_model": "deepseek-chat",
+      "apply": "https://platform.deepseek.com",
+      "note": "中文合同场景性价比高，推荐首选"
+    },
+    {
+      "id": "zhipu",
+      "name": "智谱 GLM",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "default_model": "glm-4-flash",
+      "apply": "https://open.bigmodel.cn",
+      "note": "glm-4-flash 为免费模型，可用于体验"
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot Kimi",
+      "base_url": "https://api.moonshot.cn/v1",
+      "default_model": "moonshot-v1-8k",
+      "apply": "https://platform.moonshot.cn",
+      "note": "长文本能力较好"
+    },
+    {
+      "id": "qwen",
+      "name": "通义千问（兼容模式）",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "default_model": "qwen-plus",
+      "apply": "https://dashscope.aliyun.com",
+      "note": "必须使用兼容模式地址，非原生 DashScope 协议"
+    },
+    {
+      "id": "siliconflow",
+      "name": "硅基流动 SiliconFlow",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "default_model": "Qwen/Qwen2.5-7B-Instruct",
+      "apply": "https://cloud.siliconflow.cn",
+      "note": "聚合多家开源模型，可按成本选择"
+    },
+    {
+      "id": "volcengine",
+      "name": "火山方舟 Ark",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "default_model": "doubao-pro-32k",
+      "apply": "https://console.volcengine.com/ark",
+      "note": "model 需填接入点 ID（ep- 开头）"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "default_model": "openai/gpt-4o-mini",
+      "apply": "https://openrouter.ai",
+      "note": "海外聚合平台，需自行确认网络可用性"
+    },
+    {
+      "id": "ollama",
+      "name": "本地 Ollama",
+      "base_url": "http://localhost:11434/v1",
+      "default_model": "qwen3:8b",
+      "apply": "https://ollama.com",
+      "note": "完全本地运行，api_key 可填任意非空字符串"
+    },
+    {
+      "id": "custom",
+      "name": "自定义（自建网关 / 企业内网）",
+      "base_url": "",
+      "default_model": "",
+      "apply": "",
+      "note": "填写自己的 OpenAI 兼容网关地址"
+    }
+  ]
+}

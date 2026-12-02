@@ -1,0 +1,13 @@
+{
+  "_说明": "BYOK 自带大模型配置模板。复制本文件到 ~/.workbuddy/config/contract-review/llm.json 后填入自己的密钥；本文件保持 api_key 为空，永不填写真实密钥。",
+  "_配置路径": "~/.workbuddy/config/contract-review/llm.json",
+  "_填写步骤": "1) 复制本文件到上述路径  2) 选择 provider 并填对应的 base_url 与 model  3) 填入自己的 api_key  4) 运行 python scripts/llm_doctor.py 自检",
+
+  "provider": "deepseek",
+  "base_url": "https://api.deepseek.com/v1",
+  "api_key": "",
+  "model": "deepseek-chat",
+  "temperature": 0.2,
+  "max_tokens": 4000,
+  "timeout": 120
+}
